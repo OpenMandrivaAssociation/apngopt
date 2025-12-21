@@ -6,6 +6,7 @@ License:	zlib
 Group:		Graphics
 URL:		https://sourceforge.net/projects/apng/
 Source0:	http://downloads.sourceforge.net/project/apng/APNG_Optimizer/1.4/apngopt-1.4-src.zip
+BuildRequires:	make
 Buildrequires:	zlib-devel
 BuildRequires:	libpng-devel
 BuildRequires:	pkgconfig
